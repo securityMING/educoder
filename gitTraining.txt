@@ -1,0 +1,3 @@
+helloGit
+Software Engineering Practice 2026-2 - Git public repository training
+securityMING / 申化明 20241022207
